@@ -7,7 +7,7 @@ require (
 	github.com/dsnet/compress v0.0.1
 	github.com/gdamore/tcell/v2 v2.13.5
 	github.com/gosuri/uilive v0.0.4
-	github.com/klauspost/compress v1.18.7
+	github.com/klauspost/compress v1.20.2
 	github.com/network-plane/planetui v1.0.3
 	github.com/spf13/cobra v1.10.1
 	golang.org/x/sys v0.38.0
